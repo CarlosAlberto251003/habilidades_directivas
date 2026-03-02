@@ -1,0 +1,6 @@
+REPORTE DETALLADO DE RENDIMIENTO
+=================================
+Materias críticas: Algoritmos (21.74%)
+Carrera líder: Ingeniería Civil (77.69%)
+Riesgo institucional: 28.00%
+Total registros: 200

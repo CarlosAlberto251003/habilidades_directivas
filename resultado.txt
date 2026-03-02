@@ -1,0 +1,31 @@
+=============================================
+ REPORTE DE RENDIMIENTO ACADÉMICO (%)
+=============================================
+
+1. ÍNDICE DE REPROBACIÓN POR MATERIA:
+- Algoritmos: 21.74%
+- Física: 17.14%
+- Estadística: 16.67%
+- Base de Datos: 16.13%
+- Cálculo: 8.82%
+- Programación: 8.57%
+
+2. EFECTIVIDAD PROMEDIO POR CARRERA:
+- Ingeniería Civil: 77.69%
+- Ingeniería Industrial: 77.57%
+- Ingeniería en Computación: 74.85%
+- Ingeniería Mecánica: 73.79%
+
+3. TENDENCIA DE REPROBACIÓN POR SEMESTRE:
+  Semestre 1: 12.50% del grupo reprobó
+  Semestre 2: 26.67% del grupo reprobó
+  Semestre 3: 12.12% del grupo reprobó
+  Semestre 4: 18.18% del grupo reprobó
+  Semestre 5: 13.64% del grupo reprobó
+  Semestre 6: 20.00% del grupo reprobó
+  Semestre 7: 10.71% del grupo reprobó
+  Semestre 8: 7.69% del grupo reprobó
+
+4. ANÁLISIS GLOBAL DE RIESGOS:
+- Porcentaje de alumnos en riesgo crítico (Nota < 6.5): 28.00%
+=============================================
